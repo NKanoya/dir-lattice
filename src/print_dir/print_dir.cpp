@@ -91,7 +91,7 @@ namespace DirLattice {
             }
 
             // Print the directory name
-            osm << current_dir.name << "/\n";
+            osm << current_dir.name << "\\\n";
 
             // Recursion to all subdirectories
             this -> printDirectory(current_dir);
@@ -123,6 +123,7 @@ namespace DirLattice {
      */
 
     void Directory::print() const {
+        osm << this -> name << "\\\n";
         auto dir_prt = std::make_unique<DirectoryPrinter>();
         dir_prt -> printDirectory(*this);
         std::flush(osm);
