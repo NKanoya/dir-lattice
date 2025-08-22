@@ -1,3 +1,12 @@
+///
+/// @name @c main.cpp
+///
+/// Main processes\n
+///
+/// Receiving the command-line argument and executes specific command process
+///
+/// @see Commands functions are declared in @c include/command.hpp
+///
 
 /* Only For Test
 
@@ -5,7 +14,7 @@
 #include "../test/test.hpp"
 
 // Omit the namespace of test functions
-using namespace _test_file_tree_print;
+using namespace test_file_tree_print_;
 
 */
 

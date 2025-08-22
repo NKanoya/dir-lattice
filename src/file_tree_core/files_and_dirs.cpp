@@ -1,6 +1,9 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c files_and_dirs.cpp
+///
+/// Implementations of the classes that are handles of the disk conceptions: files and directories.
+/// @see Declaration in @c include/files_and_dirs.hpp
+///
 
 #include "../../include/files_and_dirs.hpp"
 

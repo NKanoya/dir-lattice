@@ -1,6 +1,8 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c info.hpp
+///
+/// Definition of the information text
+///
 
 #ifndef DIRLATTICE_INFO_HPP
 #define DIRLATTICE_INFO_HPP

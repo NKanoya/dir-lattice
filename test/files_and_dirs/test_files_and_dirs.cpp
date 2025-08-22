@@ -1,11 +1,15 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @test @c test_files_and_dirs.cpp
+///
+/// Test processes on module @c files_and_dirs and @c print_dir.\n
+///
+/// Create a files and directories object net, and print the directory tree.
+///
 
 #include "../../include/files_and_dirs.hpp"
-#include "iostream"
 
-namespace _test_file_tree_print {
+// namespace for tests
+namespace test_file_tree_print_ {
 
     void test_files_and_dirs(){
 

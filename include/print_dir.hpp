@@ -1,6 +1,15 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c print_dir.hpp
+///
+/// Declarations of the classes generating and storing origin symbols and characters
+///
+/// @class @c OriginSymbol stores the origin marks
+/// @class @c SymbolStruct generates the marks into basic characters based on the property of width
+/// @class @c DirectoryPrinter a layer-status-possessing printer of a directory
+/// @enum @c symbols literal indexes for the symbol list
+///
+/// @see implementations in @c src/print_dir/print_dir.cpp
+///
 
 #ifndef DIRLATTICE_PRINT_DIR_HPP
 #define DIRLATTICE_PRINT_DIR_HPP

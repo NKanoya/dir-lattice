@@ -1,6 +1,10 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c read_dir.cpp
+///
+/// Implementations of the functions of reading physic directory and generate @c Directory object
+/// relationship net.
+/// @see Declaration in @c include/read_dir.hpp
+///
 
 #include "../../include/read_dir.hpp"
 #include <iostream>

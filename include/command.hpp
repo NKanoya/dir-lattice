@@ -1,6 +1,15 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c command.hpp
+///
+/// Declarations of the functions of command processes
+///
+/// @fn @c command_help() / @c command_version() / @c command_invalid() / @c command__print_path()
+///
+/// @note the command processes in this .hpp scope do not contain any validity check, which
+/// is conducted in @c src/main.cpp
+///
+/// @see implementations in @c src/command/command.cpp
+///
 
 #ifndef DIRLATTICE_COMMAND_HPP
 #define DIRLATTICE_COMMAND_HPP

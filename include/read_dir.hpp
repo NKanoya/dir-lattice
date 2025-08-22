@@ -1,6 +1,14 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c read_dir.hpp
+///
+/// Declarations of the functions reading physic directory and generate @c Directory object
+///
+/// @fn @c readDirectory() reads physic directory and create a mapping @c RootDirectory object
+/// @fn @c newRoot() (internally used) create an empty but valid root directory for the beginning of the recursion
+/// @fn @c recursive_readDirectory() (internally used) literal indexes for the symbol list
+///
+/// @see implementations in @c src/read_dir/reaa_dir.cpp
+///
 
 #ifndef DIRLATTICE_READ_DIR_HPP
 #define DIRLATTICE_READ_DIR_HPP

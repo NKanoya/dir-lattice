@@ -26,6 +26,6 @@ target_link_libraries(d-lat
         PRIVATE command
 
         # test instance
-        PRIVATE test_file_and_dirs
-        PRIVATE test_read_dir
+        # PRIVATE test_file_and_dirs
+        # PRIVATE test_read_dir
 )

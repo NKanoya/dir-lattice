@@ -1,6 +1,17 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c print_dir.hpp
+///
+/// Declarations of the handles of the disk conceptions: files and directories.
+///
+/// @class @c File representing a physic file
+/// @class @c Directory representing a physic directory, contain files and pointers of subdirectories
+/// @class @c RootDirectory ( Derived of @c Directory ) directory that does not belongs to any upper
+/// directory (more independent)
+/// @typedef @c SubDirectory ( @c Directory& ) a handle of directory objects whose copy constructors
+/// are deleted
+///
+/// @see implementations in @c src/file_tree_core/file_tree_core.cpp
+///
 
 #ifndef DIRLATTICE_FILES_AND_DIRS_HPP
 #define DIRLATTICE_FILES_AND_DIRS_HPP
@@ -187,7 +198,7 @@ namespace DirLattice{
          * A @c RootDirectory might be invalid after moved or when returned by function
          * @c readDirectory() which receives a invalid path as parameter
          *
-         * The validility of @c RootDirectory object should be checked before their methods are called
+         * The validity of @c RootDirectory object should be checked before their methods are called
          */
         inline bool is_valid() const {
             return m_is_valid;

@@ -1,12 +1,15 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c command.cpp
+///
+/// Implementations of the classes that are functions of command processes
+/// @see Declaration in @c include/command.hpp
+///
 
 #include "../../include/files_and_dirs.hpp"
-#include <iostream>
 #include "../../include/info.hpp"
 #include "../../include/command.hpp"
 #include "../../include/read_dir.hpp"
+#include <iostream>
 #include <string_view>
 
 namespace DirLattice {

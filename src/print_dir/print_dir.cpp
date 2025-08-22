@@ -1,6 +1,9 @@
-//
-// TODO: Implement the file reading logic here.
-//
+///
+/// @name @c print_dir.cpp
+///
+/// Implementations of the classes generating and storing origin symbols and characters.
+/// @see Declaration in @c include/print_dir.hpp
+///
 
 #include "../../include/files_and_dirs.hpp"
 #include <iostream>
@@ -10,8 +13,6 @@
 
 namespace DirLattice {
 
-
-
     const OriginSymbol SymbolStruct::origin_syms = {};
     const std::string SymbolStruct::horizontal_line_ = "─";
     unsigned int SymbolStruct::property_width = 4;
@@ -19,7 +20,6 @@ namespace DirLattice {
     SymbolStruct syms_list{};
 
     auto& osm = std::cout;
-
 
     const std::string& OriginSymbol::operator[](DirLattice::symbols type) const noexcept {
         // Bounds check
