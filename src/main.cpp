@@ -1,9 +1,5 @@
 
-#include <map>
-#include <iostream>
-
-// For
-#include "../include/files_and_dirs.hpp"
+/* Only For Test
 
 // For the declaration of test functions
 #include "../test/test.hpp"
@@ -11,12 +7,29 @@
 // Omit the namespace of test functions
 using namespace _test_file_tree_print;
 
+*/
 
+// For commands' functions
+#include "../include/command.hpp"
 
-int main(int argc, char* argv[]) {
+using namespace DirLattice;
 
-    _test_file_tree_print::test_files_and_dirs();
+int main(int argc, const char* argv[]) {
 
-    _test_file_tree_print::test_read_dir();
+    // Inadequate arguments
+    if(argc < 2) {
+        const char * empty = "";
+        const char * empty_argv[2] = {empty,empty};
+        CommandMap::do_command("invalid")(empty_argv);
+        return 1;
+    }
+
+    if(auto com = CommandMap::do_command(argv[1])){
+        com(argv);
+    } else {
+        CommandMap::do_command("invalid")(argv);
+        return 1;
+    }
+
     return 0;
 }

@@ -107,11 +107,10 @@ namespace DirLattice {
             // Name
             osm << file_it -> name << '\n';
         }
+        osm << "flush";
         std::flush(std::cout);
-    }
 
-    void printSubDirectory(){
-
+        // FIXME: the program cannot exit the recursion correctly
     }
 
     /*

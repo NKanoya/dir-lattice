@@ -194,10 +194,7 @@ namespace DirLattice{
         }
     };
 
-
-
 }
-
 
 
 #endif //DIRLATTICE_FILES_AND_DIRS_HPP
