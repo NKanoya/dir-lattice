@@ -37,13 +37,10 @@ See 'd-lat --help' for help.
 )";
 
 const char* result_begin_info = R"(
-
 )";
 
 const char* result_end_info = R"(
-
 )";
-
 }
 
 

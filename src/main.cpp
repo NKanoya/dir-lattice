@@ -35,10 +35,10 @@ int main(int argc, const char* argv[]) {
 
     if(auto com = CommandMap::do_command(argv[1])){
         com(argv);
+        return 0;
     } else {
         CommandMap::do_command("invalid")(argv);
         return 1;
     }
 
-    return 0;
 }

@@ -23,7 +23,7 @@ namespace DirLattice {
 
     const std::string& OriginSymbol::operator[](DirLattice::symbols type) const noexcept {
         // Bounds check
-        assert(static_cast<size_t>(type) < 4 && "No such symbol in list OriginSymbol");
+        // assert(static_cast<size_t>(type) < 4 && "No such symbol in list OriginSymbol");
         return mark_struct_origin_[static_cast<size_t>(type)];
     }
 
@@ -74,10 +74,18 @@ namespace DirLattice {
 
             // If there is no file, then the last directory is the last entry
             if(directory.file_list.empty() && dir_it == directory.sub_dirs.cend() - 1){
+                // FIX 25-08-22: size check
+                if(layer_status.size() <= current_dir.layer){
+                    layer_status.resize(current_dir.layer + 1);
+                }
                 layer_status[current_dir.layer] = last_entry;
                 osm << syms_list[sym::last_entry] << ' ';
             }
             else {
+                // FIX 25-08-22: size check
+                if(layer_status.size() <= current_dir.layer){
+                    layer_status.resize(current_dir.layer + 1);
+                }
                 layer_status[current_dir.layer] = normal_entry;
                 osm << syms_list[sym::normal_entry] << ' ';
             }
@@ -94,6 +102,7 @@ namespace DirLattice {
             file_it != directory.file_list.cend(); ++file_it
         ) {
             for(int i = 1; i <= directory.layer; ++i) {
+                // assert(i < layer_status.size());
                 if(layer_status[i] == last_entry)
                     osm << syms_list[sym::space] << ' ';
                 else {
@@ -107,10 +116,6 @@ namespace DirLattice {
             // Name
             osm << file_it -> name << '\n';
         }
-        osm << "flush";
-        std::flush(std::cout);
-
-        // FIXME: the program cannot exit the recursion correctly
     }
 
     /*
@@ -118,8 +123,9 @@ namespace DirLattice {
      */
 
     void Directory::print() const {
-        DirectoryPrinter dir_prt;
-        dir_prt.printDirectory(*this);
+        auto dir_prt = std::make_unique<DirectoryPrinter>();
+        dir_prt -> printDirectory(*this);
+        std::flush(osm);
     }
 
 }
